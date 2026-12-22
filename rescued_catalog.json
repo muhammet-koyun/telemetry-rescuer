@@ -1,0 +1,44 @@
+[
+    {
+        "name": "Sirius",
+        "type": "Star",
+        "distance": 8.6,
+        "magnitude": -1.46
+    },
+    {
+        "name": "Vega",
+        "type": "Star",
+        "distance": 25.04,
+        "magnitude": 0.03
+    },
+    {
+        "name": "Kepler-186f",
+        "type": "Planet",
+        "distance": 582.0,
+        "magnitude": 14.62
+    },
+    {
+        "name": "Proxima_Cen",
+        "type": "Star",
+        "distance": 4.24,
+        "magnitude": 11.13
+    },
+    {
+        "name": "Rigel",
+        "type": "Star",
+        "distance": 863.0,
+        "magnitude": 0.13
+    },
+    {
+        "name": "Altair",
+        "type": "Star",
+        "distance": 16.73,
+        "magnitude": 0.77
+    },
+    {
+        "name": "Barnard_Star",
+        "type": "Star",
+        "distance": 5.96,
+        "magnitude": 9.51
+    }
+]

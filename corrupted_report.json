@@ -1,0 +1,27 @@
+[
+    {
+        "line": 4,
+        "reason": "missing data",
+        "raw_data": "CORRUPT_SIGNAL_###"
+    },
+    {
+        "line": 5,
+        "reason": "negative distance",
+        "raw_data": "Betelgeuse | Star | -642.5 | 0.50"
+    },
+    {
+        "line": 7,
+        "reason": "invalid number",
+        "raw_data": "TRAPPIST-1e | Planet | NULL | 18.80"
+    },
+    {
+        "line": 9,
+        "reason": "missing data",
+        "raw_data": "HD_209458b | Planet | 159.0"
+    },
+    {
+        "line": 11,
+        "reason": "invalid number",
+        "raw_data": "Polaris | Star | ERROR | 1.98"
+    }
+]
